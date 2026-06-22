@@ -10,10 +10,10 @@ education or elicit meaningful discussions.
 
 ## labels
 
-These labels are the main 4 types of posts that can be found on
+These labels are the 3 main types of posts that can be found on
 r/theprivacymachine. Users of the subreddit frequently share any facts and/or
-opinions on the subreddit, so I created 4 labels where 2 are more towards facts
-(guide & news) and 2 opinions (experience, discussion).
+opinions on the subreddit, so I created 3 labels where 2 are more towards facts
+(guide & news) and one opinion (discussion).
 
 ### `guide`
 
@@ -34,17 +34,9 @@ examples: "Australia wants to ban AI apps and search engine results for AI
 services", "UK considering banning kids from speaking to strangers in Fortnite
 and Roblox"
 
-### `experience`
-
-the post tells a story. it surrounds the unique experience of the poster (or
-someone they know).
-
-examples: "Voice call with scammer can clone your voice now", "cult of the dead
-cow from back in the day"
-
 ### `discussion`
 
-the post stimulates replies. it could be a question, take, or argument.
+the post stimulates replies. it could be a question, take, or story.
 
 examples: "how to mass delete emails on gmail?", "Do people massively
 overestimate what incognito mode actually does?", "Looking for alternatives to
@@ -52,21 +44,20 @@ spotify that don't sell my listening data"
 
 ## edge cases
 
-*   "Snapchat told me they don't store my snaps. So why did they hand 3 years of
-    them over to law enforcement?" 
-    *   This looks like discussion, but it should be labeled as experience
-        because the content of the post actually shares the OP's experience
-        about the event. The question is actually a rhetorical one.
+*   Voice call with scammer can clone your voice now
+    *   This looks like news, but it should be labeled as discussion because
+        the content of the post actually shares the OP's experience about the
+        event without sharing any verifiable source. 
 *   Your AI Agent isn't your friend, it’s a data exfiltration goldmine.
     *   This looks like news, but it should be labeled as discussion because the
         OP is simply using a recent development as a backdrop to ask a question
         in the post content without sharing any links.
-*   Epic Games Store is literal Spyware and worse.
-    *   This looks like news, but it should be labeled as discussion because the
-        URL that OP shared points to another Reddit post, which is not a
-        credible source.
+*   Are both CloudFlare and Quad9 Good Options?
+    *   This looks like discussion, but it should be labeled as news because the
+        URL that OP shared points to a blog discussing picking between services,
+        not about a recent development.
 *   Watch F1 TV with a VPN and get it cheaper
-    *   This looks like experience, but it should be labeled as guide because
+    *   This looks like news, but it should be labeled as guide because
         the post is actually steps that can be reproduced to solve a problem,
         while having a comparison table and all. Although the post starts with a
         personal anecdote, the post's main purpose is to teach readers
@@ -109,8 +100,7 @@ what to do when encountering similar cases.
 
 ### Annotation assistance
 
-I will use Claude to pre-label ~50 examples to review its effectiveness. For
-posts that are pre-labeled I will make a note in the dataset csv.
+No pre-labelling done by LLM. All labelling done manually.
 
 ### Failure analysis
 
